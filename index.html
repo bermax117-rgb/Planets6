@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Космічна галерея</title>
+    <style>
+        body {
+            background: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffcc00;
+            text-align: center;
+        }
+
+        .item {
+            display: flex;
+            margin-bottom: 40px;
+            align-items: center;
+        }
+
+        .item:nth-child(even) {
+            flex-direction: row-reverse; /* чергуємо праворуч */
+        }
+
+        img {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s;
+            cursor: pointer;
+            margin: 0 20px;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        .caption {
+            max-width: 400px;
+            font-size: 16px;
+            color: #ccc;
+            text-align: left;
+        }
+
+        a {
+            text-decoration: none;
+            color: cyan;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #888;
+        }
+
+        @media (max-width: 800px) {
+            .item {
+                flex-direction: column !important; /* на мобільних стає вертикально */
+                text-align: center;
+            }
+
+            .caption {
+                text-align: center;
+                max-width: 90%;
+                margin-top: 10px;
+            }
+
+            img {
+                margin: 0;
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Космос у деталях 🌌</h1>
+
+    <div class="item">
+        <a href="https://uk.wikipedia.org/wiki/Меркурій" target="_blank">
+            <img src="img1.jpg" alt="Меркурій">
+        </a>
+        <div class="caption">Меркурій – найменша планета Сонячної системи та найближча до Сонця. Його поверхня вкрита кратерами і дуже гаряча.</div>
+    </div>
+
+    <div class="item">
+        <a href="https://uk.wikipedia.org/wiki/Венера" target="_blank">
+            <img src="img2.jpg" alt="Венера">
+        </a>
+        <div class="caption">Венера – «сестра Землі». Має густу атмосферу з кислотними хмарами і температуру понад 460°C.</div>
+    </div>
+
+    <div class="item">
+        <a href="https://uk.wikipedia.org/wiki/Земля" target="_blank">
+            <img src="img3.jpg" alt="Земля">
+        </a>
+        <div class="caption">Земля – наша рідна планета. Тут є вода, повітря та життя у всіх його формах.</div>
+    </div>
+
+    <div class="item">
+        <a href="https://uk.wikipedia.org/wiki/Марс" target="_blank">
+            <img src="img4.jpg" alt="Марс">
+        </a>
+        <div class="caption">Марс – червона планета. Тут є великі каньйони, вулкани і досліджують можливість існування життя.</div>
+    </div>
+
+    <div class="item">
+        <a href="https://uk.wikipedia.org/wiki/Юпітер" target="_blank">
+            <img src="img5.jpg" alt="Юпітер">
+        </a>
+        <div class="caption">Юпітер – гігантська газова планета. Має Велику червону пляму – гігантський шторм.</div>
+    </div>
+
+    <div class="item">
+        <a href="https://uk.wikipedia.org/wiki/Сатурн" target="_blank">
+            <img src="img6.jpg" alt="Сатурн">
+        </a>
+        <div class="caption">Сатурн відомий своїми красивими кільцями з льоду та каміння. Він дуже легкий – міг би плавати у воді!</div>
+    </div>
+
+    <div class="footer">
+        Зроблено мною, 8 клас
+    </div>
+
+</body>
+</html>
